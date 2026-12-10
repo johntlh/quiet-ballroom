@@ -1,0 +1,21 @@
+{
+  "name": "Quiet Ballroom",
+  "short_name": "Ballroom",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171426",
+  "theme_color": "#171426",
+  "icons": [
+    {
+      "src": "index.apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "quiet-ballroom-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

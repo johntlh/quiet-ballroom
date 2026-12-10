@@ -1,0 +1,11 @@
+Quiet Ballroom — Public Alpha 0.2: Play Anywhere
+
+Adaptive portrait/landscape/desktop play, analog touch joystick, normalized diagonal movement, keyboard and standard controller support, responsive consoles and FOH stage view, fullscreen where available, and standalone web-app metadata.
+
+HVAC starts automatically when permitted. If autoplay is blocked, an ordinary movement, touch, pointer or key gesture silently retries audio. There is no separate enable-audio action. OS/browser background suspension still applies.
+
+Controls: WASD/arrows; E interact/close; Escape return/close; L look at stage. Standard controller: left stick/D-pad movement, A interact/activate, B return, Y look at stage. Directional focus/adjustment in consoles. Touch restores the virtual joystick after keyboard/controller use.
+
+Tested: Windows headless Chrome 158; desktop and mobile emulation, rotation, fullscreen, joystick release, simulated controller/disconnect, music mute with continued HVAC, existing native Godot regression suite. Blocked-autoplay tested with a controlled test-only policy simulation. Physical mobile hardware, installed PWA and physical controllers were not tested. Safari/fullscreen and controller mappings vary by browser and OS. Very small consoles scroll.
+
+Existing artwork, lighting, positional PA, music, icons and branded loading screens are retained. No Prototype 07 features are included.
