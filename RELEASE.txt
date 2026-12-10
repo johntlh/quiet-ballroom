@@ -9,3 +9,5 @@ Controls: WASD/arrows; E interact/close; Escape return/close; L look at stage. S
 Tested: Windows headless Chrome 158; desktop and mobile emulation, rotation, fullscreen, joystick release, simulated controller/disconnect, music mute with continued HVAC, existing native Godot regression suite. Blocked-autoplay tested with a controlled test-only policy simulation. Physical mobile hardware, installed PWA and physical controllers were not tested. Safari/fullscreen and controller mappings vary by browser and OS. Very small consoles scroll.
 
 Existing artwork, lighting, positional PA, music, icons and branded loading screens are retained. No Prototype 07 features are included.
+
+0.2.1 display correction: fixes high-density/Retina rendering confined to a small bottom-left area. Verified by reproducing the original failure at pixel ratio 3, then passing nine density/layout combinations with screenshot coverage, rotation and touch movement assertions. Physical iPhone Safari remains untested.
