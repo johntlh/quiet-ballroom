@@ -92,6 +92,17 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" sizes="180x180" href="index.icon.png?v=685937b2" />
 <link rel="apple-touch-icon" sizes="180x180" href="index.apple-touch-icon.png?v=685937b2"/>
+<script>
+// Keep the approved favicon when the existing exported game sets its window icon.
+// This preserves the published game binaries and alpha version.
+(() => {
+ const icon = document.getElementById('-gd-engine-icon');
+ const approved = icon.href;
+ new MutationObserver(() => {
+  if (icon.href !== approved) icon.href = approved;
+ }).observe(icon, { attributes: true, attributeFilter: ['href'] });
+})();
+</script>
 <meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'><style>html,body{margin:0;overflow:hidden;touch-action:none}canvas{image-rendering:pixelated;touch-action:none}</style>
 	</head>
 	<body>
