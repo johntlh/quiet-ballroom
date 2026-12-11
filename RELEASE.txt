@@ -1,13 +1,13 @@
-Quiet Ballroom — Prototype 07: Roll Video
+Quiet Ballroom — Prototype 08: Load In
 
-Published December 11, 2026 from the exported build verified on the protected tools preview. This repository contains browser deployment files only.
+Published from the corrected build verified on the protected tools preview. Browser deployment files only.
 
-Roll Video adds six generated sources, independent preview/program buses, cut and timed dissolve, slide navigation, animated-loop playback, projector warm-up/cooldown, blank/freeze, and shared projection in overhead and FOH stage views.
+Walk to equipment and press F/controller X or tap its contextual button to pick up or take hold. Use the same action to put down or release. Handling is automatic from equipment properties and loaded weight; heavy furniture and wheeled equipment move forward and backward without a push/pull menu. R/controller Y rotates. Escape/controller B cancels.
 
-Existing movement, collisions, event layout, Soundcheck, Lights Up, Eyes Up, adaptive scaling, touch joystick, keyboard/controller support, fullscreen, ambience, and branded loading are retained.
+Road cases have independent block capacity, loaded weight, contents and open/closed lids. Open case contents through their separate contextual action, I, or controller View. Pack and unpack using the case inventory. Loaded surfaces carry their attached equipment; drape supports move individually within connected span limits. The stage stays fixed and signal connections remain virtual.
 
-Controls: WASD/arrows to move; E to interact; Escape to return/close; L to look at the stage. Controller: left stick/D-pad to move, A to interact, B to return, Y to look at the stage. Approach the center FOH workstation to open Video. Small consoles scroll.
+Corrections include table depth ordering, free placement at the current safe position after blocked movement, inactive attachment footprint filtering, and temporary player step-clear collision grace. Production audio, lighting and video functions are retained.
 
-Built with Godot 4.5.1 and matching templates. All seven native regression suites passed. Browser checks passed for desktop, portrait and landscape, including video controls, projector, stage navigation, touch/gamepad input and fullscreen. Nine pixel-density/layout combinations passed with rotation, insets and touch. The protected deployment passed an origin gameplay check. The owner confirmed mobile/tablet views on the protected preview.
+Verified: 159 native assertions under Godot 4.5.1 and 4.7.2, seven earlier regression suites, desktop/portrait/landscape workflows, touch and simulated controller input, orientation changes, storage, production stage-view checks, served asset hashes, and service-worker/offline checks. Physical Safari, installed-PWA hardware behavior, real controller mappings and subjective listening still require device acceptance.
 
-Physical Safari, physical controller mappings and subjective audio listening were not independently tested. The inherited web-shell label still reads ALPHA 0.2.1; gameplay includes Prototype 07. Existing compiler and exit-time ObjectDB warnings remain.
+Session state survives in-game UI, camera and viewport changes; permanent save/load is not implemented. Rotation uses quarter turns and foot-level collision shapes. Existing ObjectDB shutdown warnings remain. Cache version: quiet-ballroom-prototype08-load-in-5.
