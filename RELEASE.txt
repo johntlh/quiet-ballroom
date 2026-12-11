@@ -1,13 +1,13 @@
-Quiet Ballroom — Public Alpha 0.2: Play Anywhere
+Quiet Ballroom — Prototype 07: Roll Video
 
-Adaptive portrait/landscape/desktop play, analog touch joystick, normalized diagonal movement, keyboard and standard controller support, responsive consoles and FOH stage view, fullscreen where available, and standalone web-app metadata.
+Published December 11, 2026 from the exported build verified on the protected tools preview. This repository contains browser deployment files only.
 
-HVAC starts automatically when permitted. If autoplay is blocked, an ordinary movement, touch, pointer or key gesture silently retries audio. There is no separate enable-audio action. OS/browser background suspension still applies.
+Roll Video adds six generated sources, independent preview/program buses, cut and timed dissolve, slide navigation, animated-loop playback, projector warm-up/cooldown, blank/freeze, and shared projection in overhead and FOH stage views.
 
-Controls: WASD/arrows; E interact/close; Escape return/close; L look at stage. Standard controller: left stick/D-pad movement, A interact/activate, B return, Y look at stage. Directional focus/adjustment in consoles. Touch restores the virtual joystick after keyboard/controller use.
+Existing movement, collisions, event layout, Soundcheck, Lights Up, Eyes Up, adaptive scaling, touch joystick, keyboard/controller support, fullscreen, ambience, and branded loading are retained.
 
-Tested: Windows headless Chrome 158; desktop and mobile emulation, rotation, fullscreen, joystick release, simulated controller/disconnect, music mute with continued HVAC, existing native Godot regression suite. Blocked-autoplay tested with a controlled test-only policy simulation. Physical mobile hardware, installed PWA and physical controllers were not tested. Safari/fullscreen and controller mappings vary by browser and OS. Very small consoles scroll.
+Controls: WASD/arrows to move; E to interact; Escape to return/close; L to look at the stage. Controller: left stick/D-pad to move, A to interact, B to return, Y to look at the stage. Approach the center FOH workstation to open Video. Small consoles scroll.
 
-Existing artwork, lighting, positional PA, music, icons and branded loading screens are retained. No Prototype 07 features are included.
+Built with Godot 4.5.1 and matching templates. All seven native regression suites passed. Browser checks passed for desktop, portrait and landscape, including video controls, projector, stage navigation, touch/gamepad input and fullscreen. Nine pixel-density/layout combinations passed with rotation, insets and touch. The protected deployment passed an origin gameplay check. The owner confirmed mobile/tablet views on the protected preview.
 
-0.2.1 display correction: fixes high-density/Retina rendering confined to a small bottom-left area. Verified by reproducing the original failure at pixel ratio 3, then passing nine density/layout combinations with screenshot coverage, rotation and touch movement assertions. Physical iPhone Safari remains untested.
+Physical Safari, physical controller mappings and subjective audio listening were not independently tested. The inherited web-shell label still reads ALPHA 0.2.1; gameplay includes Prototype 07. Existing compiler and exit-time ObjectDB warnings remain.
